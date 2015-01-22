@@ -95,7 +95,7 @@ Propose your own ideas.
 
 **Required skills :** C++, Qt, electronics or electrical engineering 
 
-** Contact persons :** All Qucs developers
+**Contact persons :** All Qucs developers
 
 
 
