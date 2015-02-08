@@ -9,7 +9,7 @@ Created: 22/01/2014
 ### Introduction
 
 Here is the list of our ideas for GSOC-2015. These ideas were contributed by 
-our developers. If you 
+our developers.
 
 ### Ideas list
 
