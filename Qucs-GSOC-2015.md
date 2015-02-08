@@ -75,7 +75,7 @@ engineering
 
 #### Your own ideas
 
-Propose your own ideas.
+Propose your own ideas. Start points may be our QEP wikipage <https://github.com/Qucs/qucs/wiki/Qucs-Enhancement-Proposal> or Roadmap wikipage <https://github.com/Qucs/qucs/wiki/Roadmap>
 
 **Expected results :** Something useful for Qucs
 
