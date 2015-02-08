@@ -71,7 +71,7 @@ netlist builders for them for this purpose.
 **Required skills :** C++, Qt, SPICE models, electronics or electrical 
 engineering 
 
-** Contact person :** Vadim Kuznetsov ra3xdh@gmail.com
+**Contact person :** Vadim Kuznetsov ra3xdh@gmail.com
 
 #### Your own ideas
 
