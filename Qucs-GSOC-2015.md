@@ -20,7 +20,7 @@ our developers. If you
 It's need to backport some features from `qucs-filter-v2` to 
 `qucs-filter`(Legendre and Blinchikoff filter transfer function 
 approximations). See https://github.com/Qucs/qucs/issues/161 . Also we want to 
-add Legnedre approximation to `qucs-activefiler` (active filters synthesis tool)
+add Legenedre approximation to `qucs-activefiler` (active filters synthesis tool)
 
 **Expected results :**  New transfer function approximations in `qucs-filter`
 
@@ -51,20 +51,6 @@ conversion of these models. Especially it concerns opamps.
 models, electronics or electrical engineering 
 
 ** Contact person :** Vadim Kuznetsov ra3xdh@gmail.com
-
-#### Qt4 porting of GUI
-
-**Brief explanation :** We need help with Qt4 porting of GUI. Current tasks 
-could be found on our issue tracker at Github. 
-
-**Expected results :** GUI fully ported to Qt4 
-
-**Task level :** medium
-
-**Required skills :** C++, Qt4, build systems, GUI design
-
-**Contact persons :**  Guilherme Brondani Torri ra3xdh@gmail.com and YodaLee 
-lc85301@gmail.com
 
 #### Add more components with Spice-compatibility
 
