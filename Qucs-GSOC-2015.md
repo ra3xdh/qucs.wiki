@@ -50,7 +50,7 @@ conversion of these models. Especially it concerns opamps.
 **Required skills :** XML, scripting languages (Bash, Python, etc.), SPICE 
 models, electronics or electrical engineering 
 
-** Contact person :** Vadim Kuznetsov ra3xdh@gmail.com
+**Contact person :** Vadim Kuznetsov ra3xdh@gmail.com
 
 #### Add more components with Spice-compatibility
 
